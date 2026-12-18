@@ -1,0 +1,28 @@
+{
+  "title": "SAE J300 (Engine Oil) & SAE J306 (Automotive Gear Oil) 100 °C Kinematic Viscosity Boundaries",
+  "unit": "mm²/s (cSt) at 100 °C",
+  "reference_url": "https://lubecross.com/en/standards/",
+  "caution": "SAE J300 and SAE J306 use intentionally different numbering scales at 100 °C, whereas ISO 3448 (ISO VG) is graded at 40 °C. Never treat SAE-to-ISO VG crossover charts as exact 1:1 equivalents; always compare actual KV40, KV100, Viscosity Index, additive chemistry, and OEM approvals on the manufacturer PDS.",
+  "sae_j300_high_temp_grades": [
+    {"grade": "SAE 8", "kv100_min": 4.0, "kv100_max_exclusive": 6.1, "hths_150c_min_mpa_s": 1.7},
+    {"grade": "SAE 12", "kv100_min": 5.0, "kv100_max_exclusive": 7.1, "hths_150c_min_mpa_s": 2.0},
+    {"grade": "SAE 16", "kv100_min": 6.1, "kv100_max_exclusive": 8.2, "hths_150c_min_mpa_s": 2.3},
+    {"grade": "SAE 20", "kv100_min": 6.9, "kv100_max_exclusive": 9.3, "hths_150c_min_mpa_s": 2.6},
+    {"grade": "SAE 30", "kv100_min": 9.3, "kv100_max_exclusive": 12.5, "hths_150c_min_mpa_s": 2.9},
+    {"grade": "SAE 40", "kv100_min": 12.5, "kv100_max_exclusive": 16.3, "hths_150c_min_mpa_s": 3.5, "note": "HTHS >= 3.5 for 0W-40/5W-40/10W-40; >= 3.7 for 15W-40/20W-40/25W-40/40"},
+    {"grade": "SAE 50", "kv100_min": 16.3, "kv100_max_exclusive": 21.9, "hths_150c_min_mpa_s": 3.7},
+    {"grade": "SAE 60", "kv100_min": 21.9, "kv100_max_exclusive": 26.1, "hths_150c_min_mpa_s": 3.7}
+  ],
+  "sae_j306_high_temp_grades": [
+    {"grade": "SAE 65", "kv100_min": 3.8, "kv100_max_exclusive": 5.0},
+    {"grade": "SAE 70", "kv100_min": 5.0, "kv100_max_exclusive": 6.5},
+    {"grade": "SAE 75", "kv100_min": 6.5, "kv100_max_exclusive": 8.5},
+    {"grade": "SAE 80", "kv100_min": 8.5, "kv100_max_exclusive": 11.0},
+    {"grade": "SAE 85", "kv100_min": 11.0, "kv100_max_exclusive": 13.5},
+    {"grade": "SAE 90", "kv100_min": 13.5, "kv100_max_exclusive": 18.5},
+    {"grade": "SAE 110", "kv100_min": 18.5, "kv100_max_exclusive": 24.0},
+    {"grade": "SAE 140", "kv100_min": 24.0, "kv100_max_exclusive": 32.5},
+    {"grade": "SAE 190", "kv100_min": 32.5, "kv100_max_exclusive": 41.0},
+    {"grade": "SAE 250", "kv100_min": 41.0, "kv100_max_exclusive": null}
+  ]
+}
