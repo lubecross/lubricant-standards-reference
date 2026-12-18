@@ -1,0 +1,29 @@
+{
+  "standard": "ISO 3448",
+  "temperature_c": 40,
+  "unit": "mm2/s (cSt)",
+  "source": "Public ISO 3448 industrial liquid lubricants viscosity classification",
+  "reference_url": "https://lubecross.com/en/standards/",
+  "grades": [
+    {"iso_vg": 2, "midpoint": 2.2, "min": 1.98, "max": 2.42},
+    {"iso_vg": 3, "midpoint": 3.2, "min": 2.88, "max": 3.52},
+    {"iso_vg": 5, "midpoint": 4.6, "min": 4.14, "max": 5.06},
+    {"iso_vg": 7, "midpoint": 6.8, "min": 6.12, "max": 7.48},
+    {"iso_vg": 10, "midpoint": 10.0, "min": 9.0, "max": 11.0},
+    {"iso_vg": 15, "midpoint": 15.0, "min": 13.5, "max": 16.5},
+    {"iso_vg": 22, "midpoint": 22.0, "min": 19.8, "max": 24.2},
+    {"iso_vg": 32, "midpoint": 32.0, "min": 28.8, "max": 35.2},
+    {"iso_vg": 46, "midpoint": 46.0, "min": 41.4, "max": 50.6},
+    {"iso_vg": 68, "midpoint": 68.0, "min": 61.2, "max": 74.8},
+    {"iso_vg": 100, "midpoint": 100.0, "min": 90.0, "max": 110.0},
+    {"iso_vg": 150, "midpoint": 150.0, "min": 135.0, "max": 165.0},
+    {"iso_vg": 220, "midpoint": 220.0, "min": 198.0, "max": 242.0},
+    {"iso_vg": 320, "midpoint": 320.0, "min": 288.0, "max": 352.0},
+    {"iso_vg": 460, "midpoint": 460.0, "min": 414.0, "max": 506.0},
+    {"iso_vg": 680, "midpoint": 680.0, "min": 612.0, "max": 748.0},
+    {"iso_vg": 1000, "midpoint": 1000.0, "min": 900.0, "max": 1100.0},
+    {"iso_vg": 1500, "midpoint": 1500.0, "min": 1350.0, "max": 1650.0},
+    {"iso_vg": 2200, "midpoint": 2200.0, "min": 1980.0, "max": 2420.0},
+    {"iso_vg": 3200, "midpoint": 3200.0, "min": 2880.0, "max": 3520.0}
+  ]
+}
