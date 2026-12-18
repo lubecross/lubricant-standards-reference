@@ -1,0 +1,18 @@
+{
+  "standard": "ASTM D217 / NLGI",
+  "title": "NLGI Grease Consistency Grades (60-Stroke Worked Penetration at 25 °C)",
+  "unit": "0.1 mm (tenths of a millimeter)",
+  "reference_url": "https://lubecross.com/en/standards/",
+  "caution": "Matching NLGI grade alone does NOT imply grease compatibility. Always verify thickener chemistry (e.g., Lithium Complex vs. Polyurea vs. Calcium Sulfonate vs. Bentone clay), base oil type (mineral vs. PAO vs. PAG vs. ester), and base oil viscosity (cSt @ 40 °C) before mixing or substituting.",
+  "grades": [
+    {"nlgi": "000", "penetration_min": 445, "penetration_max": 475, "appearance": "Fluid (cooking oil)", "typical_applications": "Centralized lubrication systems, enclosed low-speed gears"},
+    {"nlgi": "00", "penetration_min": 400, "penetration_max": 430, "appearance": "Semi-fluid (applesauce)", "typical_applications": "Centralized lubrication systems, gearboxes"},
+    {"nlgi": "0", "penetration_min": 355, "penetration_max": 385, "appearance": "Very soft (brown mustard)", "typical_applications": "Centralized systems, cold-weather bearings"},
+    {"nlgi": "1", "penetration_min": 310, "penetration_max": 340, "appearance": "Soft (tomato paste)", "typical_applications": "Low-temperature bearings, centralized pumping"},
+    {"nlgi": "2", "penetration_min": 265, "penetration_max": 295, "appearance": "Normal grease (peanut butter)", "typical_applications": "Most rolling-element industrial and automotive bearings"},
+    {"nlgi": "3", "penetration_min": 220, "penetration_max": 250, "appearance": "Firm (vegetable shortening)", "typical_applications": "High-speed or vertical-shaft bearings, sealed bearings"},
+    {"nlgi": "4", "penetration_min": 175, "penetration_max": 205, "appearance": "Very firm (frozen yogurt)", "typical_applications": "Water pump seals, high-vibration slow bearings"},
+    {"nlgi": "5", "penetration_min": 130, "penetration_max": 160, "appearance": "Hard (smooth pate)", "typical_applications": "Block greases, open-cup slow-speed journals"},
+    {"nlgi": "6", "penetration_min": 85, "penetration_max": 115, "appearance": "Very hard (cheddar cheese)", "typical_applications": "Block greases for hot slow-speed mills"}
+  ]
+}
